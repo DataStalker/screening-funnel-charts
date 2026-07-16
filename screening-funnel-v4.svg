@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Aptos Display','Aptos',Calibri,'Segoe UI',sans-serif">
+  <defs>
+    <linearGradient id="gNavy" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#045a95" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#045a95" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#5f80c8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#5f80c8" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="gTeal" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#03d2cc" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#03d2cc" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ffad00" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#ffad00" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8d2e7c" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#8d2e7c" stop-opacity=".12"/>
+    </linearGradient>
+    <filter id="soft" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#042961" flood-opacity=".08"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="620" rx="14" fill="#ffffff"/>
+  <rect width="1120" height="4" fill="#045a95"/>
+  <rect width="560" height="4" fill="#03d2cc"/>
+
+  <text x="40" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#045a95">ANIMERRA</text>
+  <text x="560" y="48" text-anchor="middle" font-size="22" font-weight="800" fill="#042961" letter-spacing=".4">Antibody Screening Funnel</text>
+  <text x="560" y="70" text-anchor="middle" font-size="12" font-weight="500" fill="#587586" letter-spacing=".8">Source → Library → Expression → Binding → Acid Switch</text>
+
+  <!-- Stage headers -->
+  <g font-size="11" font-weight="700" letter-spacing="2" fill="#587586" text-anchor="middle">
+    <text x="110" y="108">SOURCE</text>
+    <text x="260" y="108">LIBRARY</text>
+    <text x="430" y="108">EXPRESSION</text>
+    <text x="600" y="108">BINDING</text>
+    <text x="770" y="108">ACID SWITCH</text>
+  </g>
+  <g stroke="#e2e8ef" stroke-width="1">
+    <line x1="60" y1="120" x2="160" y2="120"/>
+    <line x1="210" y1="120" x2="310" y2="120"/>
+    <line x1="380" y1="120" x2="480" y2="120"/>
+    <line x1="550" y1="120" x2="650" y2="120"/>
+    <line x1="720" y1="120" x2="820" y2="120"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <!-- Source column bars -->
+    <rect x="100" y="140" width="20" height="310" rx="4" fill="url(#gNavy)" stroke="#045a95" stroke-opacity=".4"/>
+    <rect x="100" y="460" width="20" height="92" rx="4" fill="url(#gBlue)" stroke="#5f80c8" stroke-opacity=".4"/>
+
+    <!-- Library column bars -->
+    <rect x="250" y="140" width="20" height="345" rx="4" fill="url(#gNavy)" stroke="#045a95" stroke-opacity=".4"/>
+    <rect x="250" y="495" width="20" height="57" rx="4" fill="url(#gBlue)" stroke="#5f80c8" stroke-opacity=".4"/>
+
+    <!-- Expression column bars -->
+    <rect x="420" y="140" width="20" height="254" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="420" y="404" width="20" height="84" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".5"/>
+    <rect x="420" y="498" width="20" height="64" rx="4" fill="url(#gPurple)" stroke="#8d2e7c" stroke-opacity=".5"/>
+
+    <!-- Binding column bars -->
+    <rect x="590" y="140" width="20" height="125" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="590" y="275" width="20" height="156" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".5"/>
+    <rect x="590" y="441" width="20" height="58" rx="4" fill="url(#gPurple)" stroke="#8d2e7c" stroke-opacity=".5"/>
+
+    <!-- Acid switch column bars -->
+    <rect x="760" y="140" width="20" height="22" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".6"/>
+    <rect x="760" y="172" width="20" height="27" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".6"/>
+    <rect x="760" y="209" width="20" height="232" rx="4" fill="url(#gPurple)" stroke="#8d2e7c" stroke-opacity=".6"/>
+
+    <!-- Flow ribbons: Source -> Library -->
+    <path d="M120,140 C185,140 185,140 250,140 L250,450 C185,450 185,450 120,450 Z" fill="url(#gNavy)"/>
+    <path d="M120,450 C185,450 185,495 250,495 L250,552 C185,552 185,552 120,552 Z" fill="url(#gBlue)"/>
+    <path d="M120,460 C185,460 185,485 250,485 L250,495 C185,495 185,460 120,460 Z" fill="url(#gNavy)" opacity=".35"/>
+
+    <!-- Library -> Expression -->
+    <path d="M270,140 C345,140 345,140 420,140 L420,394 C345,394 345,394 270,394 Z" fill="url(#gTeal)"/>
+    <path d="M270,394 C345,394 345,404 420,404 L420,488 C345,488 345,478 270,478 Z" fill="url(#gAmber)"/>
+    <path d="M270,478 C345,478 345,498 420,498 L420,552 C345,552 345,552 270,552 Z" fill="url(#gPurple)"/>
+
+    <!-- Expression -> Binding -->
+    <path d="M440,140 C515,140 515,140 590,140 L590,265 C515,265 515,265 440,265 Z" fill="url(#gTeal)"/>
+    <path d="M440,265 C515,265 515,275 590,275 L590,431 C515,431 515,394 440,394 Z" fill="url(#gAmber)"/>
+    <path d="M440,404 C515,404 515,441 590,441 L590,499 C515,499 515,488 440,488 Z" fill="url(#gPurple)"/>
+    <path d="M440,498 C515,498 515,499 590,499 L590,499 C515,499 515,562 440,562 Z" fill="url(#gPurple)" opacity=".5"/>
+
+    <!-- Binding -> Acid Switch -->
+    <path d="M610,140 C685,140 685,140 760,140 L760,162 C685,162 685,162 610,162 Z" fill="url(#gTeal)"/>
+    <path d="M610,162 C685,162 685,172 760,172 L760,199 C685,199 685,189 610,189 Z" fill="url(#gAmber)"/>
+    <path d="M610,189 C685,189 685,209 760,209 L760,441 C685,441 685,499 610,499 Z" fill="url(#gPurple)"/>
+  </g>
+
+  <!-- Left labels (source) -->
+  <g font-family="inherit">
+    <text x="92" y="291" text-anchor="end" font-size="14" font-weight="700" fill="#042961">Canine</text>
+    <text x="92" y="308" text-anchor="end" font-size="12" font-weight="500" fill="#7a8a99">n = 151</text>
+    <text x="92" y="502" text-anchor="end" font-size="14" font-weight="700" fill="#042961">Feline</text>
+    <text x="92" y="519" text-anchor="end" font-size="12" font-weight="500" fill="#7a8a99">n = 45</text>
+  </g>
+
+  <!-- Library labels (external gutter, right of column) -->
+  <g font-family="inherit">
+    <line x1="278" y1="295" x2="302" y2="295" stroke="#c8d2dc" stroke-width="1"/>
+    <text x="306" y="292" font-size="13" font-weight="700" fill="#042961">Repertoire</text>
+    <text x="306" y="307" font-size="11" font-weight="500" fill="#7a8a99">n = 151</text>
+    <line x1="278" y1="524" x2="302" y2="524" stroke="#c8d2dc" stroke-width="1"/>
+    <text x="306" y="521" font-size="13" font-weight="700" fill="#042961">Synthetic</text>
+    <text x="306" y="536" font-size="11" font-weight="500" fill="#7a8a99">n = 45</text>
+  </g>
+
+  <!-- Expression labels -->
+  <g font-family="inherit">
+    <line x1="448" y1="267" x2="472" y2="267" stroke="#c8d2dc"/>
+    <text x="476" y="264" font-size="13" font-weight="700" fill="#042961">High expression</text>
+    <text x="476" y="279" font-size="11" font-weight="500" fill="#7a8a99">n = 108</text>
+    <line x1="448" y1="446" x2="472" y2="446" stroke="#c8d2dc"/>
+    <text x="476" y="443" font-size="13" font-weight="700" fill="#042961">Medium expression</text>
+    <text x="476" y="458" font-size="11" font-weight="500" fill="#7a8a99">n = 34</text>
+    <line x1="448" y1="530" x2="472" y2="530" stroke="#c8d2dc"/>
+    <text x="476" y="527" font-size="13" font-weight="700" fill="#042961">Low expression</text>
+    <text x="476" y="542" font-size="11" font-weight="500" fill="#7a8a99">n = 54</text>
+  </g>
+
+  <!-- Binding labels -->
+  <g font-family="inherit">
+    <line x1="618" y1="202" x2="642" y2="202" stroke="#c8d2dc"/>
+    <text x="646" y="199" font-size="13" font-weight="700" fill="#042961">Strong binding</text>
+    <text x="646" y="214" font-size="11" font-weight="500" fill="#7a8a99">n = 47</text>
+    <line x1="618" y1="353" x2="642" y2="353" stroke="#c8d2dc"/>
+    <text x="646" y="350" font-size="13" font-weight="700" fill="#042961">Weak binding</text>
+    <text x="646" y="365" font-size="11" font-weight="500" fill="#7a8a99">n = 61</text>
+    <line x1="618" y1="470" x2="642" y2="470" stroke="#c8d2dc"/>
+    <text x="646" y="467" font-size="13" font-weight="700" fill="#042961">No binding</text>
+    <text x="646" y="482" font-size="11" font-weight="500" fill="#7a8a99">n = 34</text>
+  </g>
+
+  <!-- Acid switch labels -->
+  <g font-family="inherit">
+    <line x1="788" y1="151" x2="812" y2="151" stroke="#c8d2dc"/>
+    <text x="816" y="148" font-size="13" font-weight="700" fill="#042961">Strong acid switch</text>
+    <text x="816" y="163" font-size="11" font-weight="500" fill="#7a8a99">11 clones</text>
+    <line x1="788" y1="186" x2="812" y2="186" stroke="#c8d2dc"/>
+    <text x="816" y="183" font-size="13" font-weight="700" fill="#042961">Mild acid switch</text>
+    <text x="816" y="198" font-size="11" font-weight="500" fill="#7a8a99">13 clones</text>
+    <line x1="788" y1="325" x2="812" y2="325" stroke="#c8d2dc"/>
+    <text x="816" y="322" font-size="13" font-weight="700" fill="#042961">No acid switch</text>
+    <text x="816" y="337" font-size="11" font-weight="500" fill="#7a8a99">113 clones</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="40" y1="585" x2="1080" y2="585" stroke="#e2e8ef"/>
+  <text x="40" y="605" font-size="11" font-weight="600" fill="#7a8a99">196 candidates screened · 137 clones characterized</text>
+  <text x="1080" y="605" text-anchor="end" font-size="11" font-weight="500" fill="#7a8a99">© Animerra, Inc.</text>
+</svg>

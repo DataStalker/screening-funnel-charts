@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="'Aptos Display','Aptos',Calibri,'Segoe UI',sans-serif">
+  <defs>
+    <linearGradient id="gNavy" x1="0" x2="1"><stop offset="0" stop-color="#045a95" stop-opacity=".38"/><stop offset="1" stop-color="#045a95" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="gBlue" x1="0" x2="1"><stop offset="0" stop-color="#5f80c8" stop-opacity=".38"/><stop offset="1" stop-color="#5f80c8" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="gTeal" x1="0" x2="1"><stop offset="0" stop-color="#03d2cc" stop-opacity=".38"/><stop offset="1" stop-color="#03d2cc" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" x2="1"><stop offset="0" stop-color="#ffad00" stop-opacity=".38"/><stop offset="1" stop-color="#ffad00" stop-opacity=".18"/></linearGradient>
+    <linearGradient id="gPurple" x1="0" x2="1"><stop offset="0" stop-color="#8d2e7c" stop-opacity=".32"/><stop offset="1" stop-color="#8d2e7c" stop-opacity=".12"/></linearGradient>
+    <linearGradient id="gDark" x1="0" x2="1"><stop offset="0" stop-color="#042961" stop-opacity=".45"/><stop offset="1" stop-color="#042961" stop-opacity=".22"/></linearGradient>
+    <filter id="soft" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#042961" flood-opacity=".08"/></filter>
+  </defs>
+
+  <rect width="1120" height="620" rx="14" fill="#ffffff"/>
+  <rect width="1120" height="4" fill="#045a95"/>
+  <rect width="560" height="4" fill="#03d2cc"/>
+
+  <text x="40" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#045a95">ANIMERRA</text>
+  <text x="560" y="48" text-anchor="middle" font-size="22" font-weight="800" fill="#042961" letter-spacing=".4">Stabilized Synthetic Screening</text>
+  <text x="560" y="70" text-anchor="middle" font-size="12" font-weight="500" fill="#587586" letter-spacing=".8">Source → Expression → Binding → Inhibition → Affinity (Kd)</text>
+
+  <g font-size="11" font-weight="700" letter-spacing="2" fill="#587586" text-anchor="middle">
+    <text x="110" y="108">SOURCE</text>
+    <text x="260" y="108">EXPRESSION</text>
+    <text x="430" y="108">BINDING</text>
+    <text x="600" y="108">INHIBITION</text>
+    <text x="770" y="108">AFFINITY (Kd)</text>
+  </g>
+  <g stroke="#e2e8ef">
+    <line x1="60" y1="120" x2="160" y2="120"/>
+    <line x1="210" y1="120" x2="310" y2="120"/>
+    <line x1="380" y1="120" x2="480" y2="120"/>
+    <line x1="550" y1="120" x2="650" y2="120"/>
+    <line x1="720" y1="120" x2="820" y2="120"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <!-- Source bars -->
+    <rect x="100" y="140" width="20" height="330" rx="4" fill="url(#gNavy)" stroke="#045a95" stroke-opacity=".4"/>
+    <rect x="100" y="480" width="20" height="75" rx="4" fill="url(#gBlue)" stroke="#5f80c8" stroke-opacity=".4"/>
+
+    <!-- Expression bars -->
+    <rect x="250" y="140" width="20" height="220" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="250" y="370" width="20" height="92" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".5"/>
+    <rect x="250" y="472" width="20" height="83" rx="4" fill="url(#gPurple)" stroke="#8d2e7c" stroke-opacity=".5"/>
+
+    <!-- Binding bars -->
+    <rect x="420" y="140" width="20" height="238" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="420" y="388" width="20" height="78" rx="4" fill="url(#gPurple)" stroke="#8d2e7c" stroke-opacity=".5"/>
+
+    <!-- Inhibition bars -->
+    <rect x="590" y="140" width="20" height="188" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="590" y="338" width="20" height="52" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".5"/>
+
+    <!-- Affinity bars -->
+    <rect x="760" y="140" width="20" height="26" rx="4" fill="url(#gDark)" stroke="#042961" stroke-opacity=".5"/>
+    <rect x="760" y="176" width="20" height="64" rx="4" fill="url(#gTeal)" stroke="#03d2cc" stroke-opacity=".5"/>
+    <rect x="760" y="250" width="20" height="97" rx="4" fill="url(#gAmber)" stroke="#ffad00" stroke-opacity=".5"/>
+
+    <!-- Source -> Expression -->
+    <path d="M120,140 C185,140 185,140 250,140 L250,360 C185,360 185,360 120,360 Z" fill="url(#gTeal)"/>
+    <path d="M120,360 C185,360 185,370 250,370 L250,462 C185,462 185,452 120,452 Z" fill="url(#gAmber)"/>
+    <path d="M120,452 C185,452 185,472 250,472 L250,470 C185,470 185,470 120,470 Z" fill="url(#gPurple)" opacity=".6"/>
+    <path d="M120,480 C185,480 185,472 250,472 L250,555 C185,555 185,555 120,555 Z" fill="url(#gPurple)"/>
+
+    <!-- Expression -> Binding -->
+    <path d="M270,140 C345,140 345,140 420,140 L420,378 C345,378 345,378 270,378 Z" fill="url(#gTeal)"/>
+    <path d="M270,378 C345,378 345,388 420,388 L420,466 C345,466 345,555 270,555 Z" fill="url(#gPurple)"/>
+
+    <!-- Binding -> Inhibition -->
+    <path d="M440,140 C515,140 515,140 590,140 L590,328 C515,328 515,328 440,328 Z" fill="url(#gTeal)"/>
+    <path d="M440,328 C515,328 515,338 590,338 L590,390 C515,390 515,378 440,378 Z" fill="url(#gAmber)"/>
+
+    <!-- Inhibition -> Affinity -->
+    <path d="M610,140 C685,140 685,140 760,140 L760,166 C685,166 685,166 610,166 Z" fill="url(#gDark)"/>
+    <path d="M610,166 C685,166 685,176 760,176 L760,240 C685,240 685,230 610,230 Z" fill="url(#gTeal)"/>
+    <path d="M610,230 C685,230 685,250 760,250 L760,347 C685,347 685,328 610,328 Z" fill="url(#gAmber)"/>
+  </g>
+
+  <!-- Source labels -->
+  <g>
+    <text x="92" y="301" text-anchor="end" font-size="14" font-weight="700" fill="#042961">Synthetic</text>
+    <text x="92" y="318" text-anchor="end" font-size="12" font-weight="500" fill="#7a8a99">n = 90</text>
+    <text x="92" y="512" text-anchor="end" font-size="14" font-weight="700" fill="#042961">Repertoire</text>
+    <text x="92" y="529" text-anchor="end" font-size="12" font-weight="500" fill="#7a8a99">n = 20</text>
+  </g>
+
+  <!-- Expression labels -->
+  <g>
+    <line x1="278" y1="245" x2="302" y2="245" stroke="#c8d2dc"/>
+    <text x="306" y="242" font-size="13" font-weight="700" fill="#042961">High expression</text>
+    <text x="306" y="257" font-size="11" font-weight="500" fill="#7a8a99">n = 55</text>
+    <line x1="278" y1="411" x2="302" y2="411" stroke="#c8d2dc"/>
+    <text x="306" y="408" font-size="13" font-weight="700" fill="#042961">Medium expression</text>
+    <text x="306" y="423" font-size="11" font-weight="500" fill="#7a8a99">n = 25</text>
+    <line x1="278" y1="510" x2="302" y2="510" stroke="#c8d2dc"/>
+    <text x="306" y="507" font-size="13" font-weight="700" fill="#042961">Low expression</text>
+    <text x="306" y="522" font-size="11" font-weight="500" fill="#7a8a99">n = 30</text>
+  </g>
+
+  <!-- Binding labels -->
+  <g>
+    <line x1="448" y1="257" x2="472" y2="257" stroke="#c8d2dc"/>
+    <text x="476" y="254" font-size="13" font-weight="700" fill="#042961">Binder</text>
+    <text x="476" y="269" font-size="11" font-weight="500" fill="#7a8a99">n = 60</text>
+    <line x1="448" y1="425" x2="472" y2="425" stroke="#c8d2dc"/>
+    <text x="476" y="422" font-size="13" font-weight="700" fill="#042961">Non-binder</text>
+    <text x="476" y="437" font-size="11" font-weight="500" fill="#7a8a99">n = 20</text>
+  </g>
+
+  <!-- Inhibition labels -->
+  <g>
+    <line x1="618" y1="232" x2="642" y2="232" stroke="#c8d2dc"/>
+    <text x="646" y="229" font-size="13" font-weight="700" fill="#042961">Inhibitor</text>
+    <text x="646" y="244" font-size="11" font-weight="500" fill="#7a8a99">n = 50</text>
+    <line x1="618" y1="362" x2="642" y2="362" stroke="#c8d2dc"/>
+    <text x="646" y="359" font-size="13" font-weight="700" fill="#042961">Non-inhibitor</text>
+    <text x="646" y="374" font-size="11" font-weight="500" fill="#7a8a99">n = 10</text>
+  </g>
+
+  <!-- Affinity labels -->
+  <g>
+    <line x1="788" y1="153" x2="812" y2="153" stroke="#c8d2dc"/>
+    <text x="816" y="150" font-size="13" font-weight="700" fill="#042961">Kd &lt; 1 nM</text>
+    <text x="816" y="165" font-size="11" font-weight="500" fill="#7a8a99">7 clones</text>
+    <line x1="788" y1="208" x2="812" y2="208" stroke="#c8d2dc"/>
+    <text x="816" y="205" font-size="13" font-weight="700" fill="#042961">Kd 1–50 nM</text>
+    <text x="816" y="220" font-size="11" font-weight="500" fill="#7a8a99">17 clones</text>
+    <line x1="788" y1="298" x2="812" y2="298" stroke="#c8d2dc"/>
+    <text x="816" y="295" font-size="13" font-weight="700" fill="#042961">Kd &gt; 50 nM</text>
+    <text x="816" y="310" font-size="11" font-weight="500" fill="#7a8a99">26 clones</text>
+  </g>
+
+  <line x1="40" y1="585" x2="1080" y2="585" stroke="#e2e8ef"/>
+  <text x="40" y="605" font-size="11" font-weight="600" fill="#7a8a99">110 candidates screened · 50 inhibitors identified</text>
+  <text x="1080" y="605" text-anchor="end" font-size="11" font-weight="500" fill="#7a8a99">© Animerra, Inc.</text>
+</svg>
